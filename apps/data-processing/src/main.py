@@ -412,6 +412,8 @@ def main():
             # service fails fast instead of running with a broken/unpinned model.
             from src.analytics.ner_service import check_model_available
 
+import utils.transport
+import utils.session
             try:
                 check_model_available()
             except Exception as exc:
